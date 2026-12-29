@@ -2,6 +2,8 @@
 
 مشروع متكامل (خالي تماماً من أي بيانات شخصية) يضم ثلاثة أجزاء تعمل معاً:
 
+> **تحميل ملف الـ APK مباشرة:** [SkyPulseAI-v1.0.0-debug.apk](https://github.com/yousefelrayes1/skypulse-ai/raw/main/releases/SkyPulseAI-v1.0.0-debug.apk) (16 MB)
+
 1. **تطبيق أندرويد حقيقي (`android/`)** — Kotlin + Jetpack Compose (RTL عربي)
    - المحرك الهجين (`HybridEngine`): أوامر محلية بـ 0 توكن (كشاف، منبه، يوتيوب، رادار OTP)، إعادة تشغيل المهارات المحفوظة (`SkillCacheStore`)، بوابة الأمان (`SafetyGateManager`)، وجسر الكمبيوتر (`PcBridgeClient`).
    - خدمة إمكانية الوصول (`SkyPulseAccessibilityService`): قراءة هيكل الشاشة (XML) مع احترام قائمة حظر تطبيقات البنوك وكلمات المرور.
