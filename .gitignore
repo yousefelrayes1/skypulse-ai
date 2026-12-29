@@ -1,0 +1,21 @@
+# Gradle / Android build artifacts
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python / PC Bridge runtime
+pc-bridge/.venv/
+pc-bridge/__pycache__/
+pc-bridge/.bridge_token
+pc-bridge/shared_files/
+*.pyc
+
+# OS / misc
+.DS_Store
+Thumbs.db

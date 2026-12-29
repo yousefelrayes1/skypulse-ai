@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نبض • SkyPulse AI</string>
+    <string name="accessibility_service_label">نبض • محرك الأتمتة الهجين</string>
+    <string name="accessibility_service_description">يقرأ هيكل الشاشة محلياً (XML) لتنفيذ أوامر المستخدم بسرعة وبأقل تكلفة، مع استبعاد تطبيقات البنوك وكلمات المرور تلقائياً.</string>
+    <string name="otp_radar_label">نبض • رادار OTP المحلي</string>
+</resources>
